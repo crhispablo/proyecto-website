@@ -44,11 +44,9 @@ img {
 
 header {
     background-color: #1A1A1A;
-    display: flex;
+    width: 100%;
     flex-direction: column;
     justify-content: space-between;
-    align-items: center;
-    padding-right: 2rem;
 }
 
 ul {
@@ -63,6 +61,7 @@ ul {
     padding-top: 0.75rem;
     padding-bottom: 0.50rem;
     padding-left: 2rem;
+    margin-left: -1rem;
 }
 
 /* sacar bullets */
@@ -71,11 +70,45 @@ ul {
 }
 
 /* color del texto */
-a {
+.estiloslinknav {
     color: #FFFFFF;
-    text-decoration: none;
     font-family: "Open Sans", sans-serif;
     font-size: 2rem;
+}
+
+.botonform {
+    background-color: #1A1A1A;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    border-radius: 15px;
+}
+
+.botonform:hover {
+    background-color: #FFFFFF;
+
+}
+
+.botonheader {
+    background-color: #C5992E;
+    color: #FFFFFF;
+    font-family: "Open Sans", sans-serif;
+    border-radius: 15px;
+}
+
+.botonheader:hover {
+    background-color: #FFFFFF;
+}
+
+form {
+    font-family: "Open Sans", sans-serif;
+    color: black;
+    border-radius: 15px;
+}
+
+nav li a:hover {
+    text-decoration: none;
+    font-weight: bold;
+
 }
 
 main {
@@ -86,6 +119,8 @@ main {
 }
 
 body {
+    margin: 0;
+    padding: 0;
     background-color: #C5992E;
 }
 
@@ -107,106 +142,56 @@ p {
     margin-top: 1rem;
 }
 
-
-.sectionpar {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-top: 1rem;
-    gap: 2rem;
-}
-
-/* propiedades de flex*/
-.contenedortarjetas {
-    height: auto;
-    /*llamo propiedades*/
-    display: flex;
-    /* se aplica al padre de lo que quiero distribuir*/
-    flex-direction: column;
-    /* distribuye los elementos a lo largo del eje principal en este caso es horizontal por defecto row*/
-    justify-content: space-around;
-    /*distribuye los elementos sobre el eje secundario en este caso es vertical*/
-    align-items: center;
-    /*genera espacios flex*/
-    gap: 3rem;
-    margin-top: 2rem;
-    margin-bottom: 3rem;
-    width: 100%;
+h2 {
+    text-align: center;
+    color: black;
 }
 
 .contenedortarjetas article h3 {
     text-align: center;
     margin: 1rem;
+    color: black;
 }
 
 /* para aplicar esquinas redondeadas a una imagen*/
 .contenedortarjetas figure img {
     border-radius: 50px;
-    max-width: 100%;
+    max-width: 90%;
     height: auto;
 }
 
 .tarjetas {
-    width: 90rem;
-    max-width: 450px;
+    text-align: center;
     padding: 1rem;
 }
 
 .tarjetas p {
     text-align: center;
     margin: 1rem;
+    color: black;
 }
 
 /* SECCION PRODUCTOS */
 
-.sectionproductos {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-    padding: 1rem;
-    margin: 2rem;
-}
-
-.sectionproductos h2 {
-    align-items: center;
-    margin-bottom: 1rem;
-}
-
-/*estilos productos */
-/*mobile first*/
-.contenedorproductos {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: (6, 1fr);
-    grid-template-areas:
-        "imagenD"
-        "imagenE"
-        "imagenF"
-        "imagenG"
-        "imagenH"
-        "imagenI";
-    gap: 20px;
-    padding: 1rem;
-    place-items: center;
-}
-
-/* Centrado de cada contenedor figure */
-.contenedorproductos figure {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    width: 100%;
-}
-
-/* Imágenes proporcionales y con esquinas redondeadas */
-.contenedorproductos figure img {
-    width: 100%;
-    max-width: 380px;
-    height: 480px;
+/* Ajusta la altura de las imágenes dentro del carrusel */
+.carousel-inner img {
+    height: 600px;
+    /* Cambiá a la altura que prefieras (ej. 350px, 450px) */
     object-fit: cover;
-    border-radius: 25px;
+    /* Evita que la foto se estire o deforme, recortando prolijo */
+    width: 100%;
+    /*le damos un borde a la imagen*/
+    border-radius: 50px;
 }
+
+.banner {
+    max-width: 500px;
+    /* Ancho máximo que va a tener el carrusel */
+    margin: 2rem auto;
+    /* Centra horizontalmente y da espacio arriba/abajo */
+}
+
+
 
 
 
@@ -317,7 +302,7 @@ p {
 }
 
 .contenedorgaleria figure img {
-    width: 65rem;
+    max-width: 100%;
     border-radius: 50px;
 }
 
@@ -344,13 +329,14 @@ p {
     text-align: center;
     margin-bottom: 4rem;
     margin-top: 3rem;
+    color: black;
 }
 
 /* estilo contacto*/
 .contenedorcontacto {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: (4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
     gap: 20px;
     padding: 10rem;
     margin-bottom: 7rem;
@@ -370,7 +356,8 @@ p {
 /* Centra y asegura el texto de los h2 */
 .contenedorcontacto article h2 {
     text-align: center;
-    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    margin: 1rem;
 }
 
 .contacto {
@@ -440,7 +427,7 @@ footer {
     .contenedorproductos {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: (2, 1fr);
+        grid-template-rows: 1fr;
         grid-template-areas:
             "imagenD" "imagenE" "imagenF"
             "imagenG" "imagenH" "imagenI";
@@ -464,7 +451,7 @@ footer {
     .contenedorcontacto {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        grid-template-rows: 1fr;
+        grid-template-rows: repeat(2, 1fr);
         gap: 20px;
         padding: 10rem;
         margin-bottom: 7rem;
