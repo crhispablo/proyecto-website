@@ -61,7 +61,7 @@ ul {
     padding-top: 0.75rem;
     padding-bottom: 0.50rem;
     padding-left: 2rem;
-    margin-left: -1rem;
+    margin-left: -2rem;
 }
 
 /* sacar bullets */
@@ -106,9 +106,15 @@ form {
 }
 
 nav li a:hover {
-    text-decoration: none;
-    font-weight: bold;
+    text-decoration: solid;
+}
 
+nav li a:active {
+    text-decoration: solid;
+}
+
+nav li a:focus {
+    text-decoration: solid;
 }
 
 main {
