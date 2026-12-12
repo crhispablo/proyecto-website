@@ -192,11 +192,24 @@ h2 {
     color: black;
 }
 
+/* Base: Mobile (1 columna) */
+.contenedor-cards {
+    grid-template-columns: 1fr;
+}
+
+/* Tablet (desde 768px: 2 columnas) */
+@media (min-width: 768px) {
+    .contenedor-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
 /* SECCION PRODUCTOS */
 
 /* Ajusta la altura de las imágenes dentro del carrusel */
 .carousel-inner img {
-    height: 600px;
+    height: 520px;
     /* Cambiá a la altura que prefieras (ej. 350px, 450px) */
     object-fit: cover;
     /* Evita que la foto se estire o deforme, recortando prolijo */
@@ -206,7 +219,7 @@ h2 {
 }
 
 .banner {
-    max-width: 500px;
+    max-width: 420px;
     /* Ancho máximo que va a tener el carrusel */
     margin: 2rem auto;
     /* Centra horizontalmente y da espacio arriba/abajo */
@@ -324,7 +337,9 @@ h2 {
 
 .contenedorgaleria figure img {
     max-width: 100%;
+    height: 480px;
     border-radius: 50px;
+    object-fit: cover;
 }
 
 
@@ -348,8 +363,8 @@ h2 {
 .sectioncontacto h1 {
     font-size: 3rem;
     text-align: center;
-    margin-bottom: 4rem;
-    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
     color: black;
 }
 
@@ -357,10 +372,10 @@ h2 {
 .contenedorcontacto {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: repeat(4, 1fr);
+    grid-template-rows: auto;
     gap: 20px;
-    padding: 10rem;
-    margin-bottom: 7rem;
+    padding: 1.5rem 1rem;
+    margin-bottom: 1.5rem;
 }
 
 /* Aplica la alineación centrada y en columna a todas las tarjetas de contacto */
@@ -378,7 +393,9 @@ h2 {
 .contenedorcontacto article h2 {
     text-align: center;
     font-family: "Open Sans", sans-serif;
-    margin: 1rem;
+    font-size: 1.50rem;
+    /* Ajustá el tamaño del título */
+    margin: 0.5rem 0;
 }
 
 .contacto {
@@ -392,10 +409,12 @@ h2 {
 
 }
 
+
+
 /* Tamaño de todas las imágenes de contacto a la mitad */
 .contenedorcontacto figure img {
-    width: 120px;
-    height: 120px;
+    width: 85px;
+    height: 85px;
     object-fit: contain;
 }
 
@@ -444,6 +463,14 @@ footer {
         flex-direction: row;
     }
 
+
+    /* Desktop (desde 1024px: 3 columnas) */
+    @media (min-width: 1024px) {
+        .contenedor-cards {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
     /* productos */
     .contenedorproductos {
         display: grid;
@@ -472,10 +499,10 @@ footer {
     .contenedorcontacto {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        grid-template-rows: repeat(2, 1fr);
+        grid-template-rows: auto;
         gap: 20px;
-        padding: 10rem;
-        margin-bottom: 7rem;
+        padding: 1.5rem 1rem;
+        margin-bottom: 1.5rem;
     }
 
     footer {
