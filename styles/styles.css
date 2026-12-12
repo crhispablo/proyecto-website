@@ -76,6 +76,7 @@ ul {
     font-size: 2rem;
 }
 
+/* boton formulario */
 .botonform {
     background-color: #1A1A1A;
     color: white;
@@ -88,6 +89,14 @@ ul {
 
 }
 
+form {
+    font-family: "Open Sans", sans-serif;
+    color: black;
+    border-radius: 15px;
+}
+
+
+/* boton nav/bar search */
 .botonheader {
     background-color: #C5992E;
     color: #FFFFFF;
@@ -99,11 +108,7 @@ ul {
     background-color: #FFFFFF;
 }
 
-form {
-    font-family: "Open Sans", sans-serif;
-    color: black;
-    border-radius: 15px;
-}
+
 
 nav li a:hover {
     text-decoration: solid;
@@ -116,6 +121,11 @@ nav li a:active {
 nav li a:focus {
     text-decoration: solid;
 }
+
+nav li a:visited {
+    text-decoration: solid;
+}
+
 
 main {
     display: flex;
