@@ -61,3 +61,13 @@
         padding: 4rem;
     }
 }
+
+// Vista Tablet
+@include tablet {
+
+    /* galeria */
+    .contenedorgaleria {
+        @include grid(repeat(2, 1fr), auto, "imagenA imagenB" "imagenC imagenD", 15px);
+        padding: 2rem;
+    }
+}

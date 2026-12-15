@@ -2,7 +2,7 @@
 @use "../utilities/mixins" as *;
 @use "../utilities/extends" as *;
 
-
+// vista de celu
 footer {
     margin-top: 1rem;
     background-color: $secundario;
@@ -15,10 +15,38 @@ footer {
 
     .redes {
         // llamamos al mixin flex
-        @include flex(null, null, center, 2rem);
+        @include flex(null, null, center, 1rem);
+        list-style: none; // Quita los puntos de la lista
+
+        img {
+            width: 3rem; // Ajustá este valor según el tamaño deseado
+            height: 3rem;
+            object-fit: contain; // Mantiene la proporción del logo
+            display: block;
+        }
 
 
-        height: 4rem;
+    }
+}
+
+
+
+// vista de tablet
+@include tablet {
+    footer {
+        // llamamos al mixin flex
+        @include flex(row, space-between, center, null);
+
+        .redes {
+            // llamamos al mixin flex con espacio intermedio
+            @include flex(row, null, center, 1.5rem);
+            width: auto;
+
+            img {
+                width: 2.5rem;
+                height: 2.5rem;
+            }
+        }
     }
 }
 
@@ -26,13 +54,14 @@ footer {
 @include escritorio {
 
     footer {
+
         // llamamos al mixin flex
         @include flex(row, space-around, center, null);
-    }
 
-    .redes {
-        // llamamos al mixin flex
-        @include flex(row, null, center, 2rem);
-        width: auto;
+        .redes {
+            // llamamos al mixin flex
+            @include flex(row, null, center, 2rem);
+            width: auto;
+        }
     }
 }
