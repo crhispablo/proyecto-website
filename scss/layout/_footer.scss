@@ -1,0 +1,38 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+@use "../utilities/extends" as *;
+
+
+footer {
+    margin-top: 1rem;
+    background-color: $secundario;
+    color: $terciario;
+    padding: 1rem;
+    // llamamos al mixin flex
+    @include flex(column, space-around, center, null);
+
+    @extend %anchototal;
+
+    .redes {
+        // llamamos al mixin flex
+        @include flex(null, null, center, 2rem);
+
+
+        height: 4rem;
+    }
+}
+
+// vista de escritorio
+@include escritorio {
+
+    footer {
+        // llamamos al mixin flex
+        @include flex(row, space-around, center, null);
+    }
+
+    .redes {
+        // llamamos al mixin flex
+        @include flex(row, null, center, 2rem);
+        width: auto;
+    }
+}

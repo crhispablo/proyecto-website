@@ -1,0 +1,23 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+main {
+    color: $cuarto;
+    // llamamos al mixin flex
+    @include flex(column, null, center, null);
+
+    margin-top: 1rem;
+}
+
+h2 {
+    text-align: center;
+}
+
+p {
+    font-family: $fuente-secundaria;
+}
+
+.tituloprincipal {
+    color: $quinto;
+    font-weight: 900;
+}

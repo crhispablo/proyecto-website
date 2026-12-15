@@ -1,0 +1,63 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+@use "../utilities/extends" as *;
+
+.sectiongaleria {
+    // llamamos al mixin flex
+    @include flex(column, null, center, null);
+
+    margin-top: 0.5rem;
+}
+
+.contenedorgaleria {
+    // llamamos al mixin grid
+
+    @include grid(1fr, repeat(4, 1fr), "imagenA" "imagenB" "imagenC" "imagenD", 30px);
+
+    padding: 4rem;
+
+    figure img {
+        @extend %anchototal;
+        height: 480px;
+        border-radius: 50px;
+        object-fit: cover;
+    }
+}
+
+// areas de la galeria
+.imagenuno {
+    grid-area: imagenA;
+}
+
+.imagendos {
+    grid-area: imagenB;
+}
+
+.imagentres {
+    grid-area: imagenC;
+}
+
+.imagencuatro {
+    grid-area: imagenD;
+}
+
+.stock {
+    // llamamos al mixin flex
+    @include flex(null, null, end, null);
+    margin-top: 2rem;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+// vista de escritorio
+
+@include escritorio {
+
+    /* galeria */
+    .contenedorgaleria {
+
+        @include grid(repeat(2, 1fr), repeat(2, 1fr), "imagenA imagenB" "imagenC imagenD", 30px);
+
+        padding: 4rem;
+    }
+}

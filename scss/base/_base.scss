@@ -1,0 +1,36 @@
+@use "../utilities/variables" as *;
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: $primario;
+}
+
+h1,
+h2,
+h3 {
+    font-family: $fuente-principal;
+}
+
+/* tamaños de fuente */
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1rem;
+}
+
+/* Para el ancho maximo de las imagenes */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+ul {
+    list-style: none;
+}

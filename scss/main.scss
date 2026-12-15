@@ -1,0 +1,19 @@
+//utilities 
+@use "utilities/extends";
+@use "utilities/mixins";
+@use "utilities/variables";
+
+//base
+@use "base/base";
+@use "base/fuentes";
+@use "base/reseteo";
+
+//components
+@use "components/tarjetas";
+
+//layout
+@use "layout/footer";
+@use "layout/galeria";
+@use "layout/header";
+@use "layout/main";
+@use "layout/nosotros"

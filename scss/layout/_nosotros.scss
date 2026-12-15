@@ -1,0 +1,179 @@
+@use "../utilities/mixins" as *;
+@use "../utilities/extends" as *;
+@use "../utilities/variables" as *;
+
+
+
+/* SECCION NOSOTROS */
+
+.sectionnosotros {
+    // llamamos al mixin flex
+    @include flex(column, null, center, 1rem);
+
+    margin-top: 0.5rem;
+
+}
+
+.contenedornosotros {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    // llamamos al mixin flex
+    @include flex(null, center, null, null);
+
+    width: 100%;
+}
+
+
+.nosotros {
+    // llamamos al mixin flex
+    @include flex(row-reverse, center, center, 2rem);
+
+    /* Pone el <p> a la izquierda y el <figure> a la derecha */
+    flex-wrap: wrap;
+    /* Permite acomodarse si la pantalla es chica */
+
+    /* Centra verticalmente el texto con la imagen */
+
+    /* Espacio entre el texto y la foto */
+    max-width: 1000px;
+    width: 90%;
+    padding: 20px;
+    margin-bottom: 3.5rem;
+    margin-top: 2rem;
+}
+
+/* El título queda arriba ocupando todo el ancho */
+.nosotros h2 {
+    width: 100%;
+    text-align: left;
+}
+
+/* Bloque del texto a la izquierda */
+.nosotros p {
+    flex: 1;
+    min-width: 280px;
+    line-height: 2.1;
+    font-size: 1.5rem;
+}
+
+/* Bloque de la imagen a la derecha */
+.nosotros figure {
+    flex: 1;
+    min-width: 280px;
+    max-width: 450px;
+    margin: 0;
+    padding: 0;
+}
+
+.nosotros figure img {
+    @extend %anchototal;
+    height: auto;
+    border-radius: 50px;
+}
+
+
+
+/* SECCION CONTACTO */
+.sectioncontacto {
+    // llamamos al mixin flex
+    @include flex(column, null, center, 1rem);
+
+    width: 100%;
+
+}
+
+.sectioncontacto h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+    color: $secundario;
+}
+
+/* estilo contacto*/
+.contenedorcontacto {
+    // grid
+    @include grid(1fr, auto, null, 20px);
+
+    padding: 1.5rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Aplica la alineación centrada y en columna a todas las tarjetas de contacto */
+.contenedorcontacto article {
+    // llamamos al mixin flex
+    @include flex(column, null, center, 0.5rem);
+
+    text-align: center;
+
+    flex: 1;
+    /* Hace que todas tengan el mismo ancho parejo */
+}
+
+/* Centra y asegura el texto de los h2 */
+.contenedorcontacto article h2 {
+    text-align: center;
+    font-family: "$fuentesecundaria", sans-serif;
+    font-size: 1.50rem;
+    /* Ajustá el tamaño del título */
+    margin: 0.5rem 0;
+}
+
+.contacto {
+    // llamamos al mixin flex
+    @include flex(column, null, center, 0.8rem);
+
+    /* Coloca los elementos uno debajo del otro */
+
+    /* Centra horizontalmente los textos y la imagen */
+    text-align: center;
+
+
+}
+
+
+
+/* Tamaño de todas las imágenes de contacto a la mitad */
+.contenedorcontacto figure img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.contenedorcontacto figure {
+    margin: 0.5rem 0 0 0;
+    // llamamos al mixin flex
+    @include flex(null, center, null, null);
+
+}
+
+/* boton formulario contacto*/
+.botonform {
+    background-color: $secundario;
+    color: $terciario;
+    font-family: "$fuentesecundaria", sans-serif;
+    border-radius: 15px;
+}
+
+&:hover {
+    background-color: $terciario;
+
+}
+
+form {
+    font-family: "$fuentesecundaria", sans-serif;
+    color: $secundario;
+    border-radius: 15px;
+}
+
+// vista de escritorio
+@include escritorio {
+    .contenedorcontacto {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: auto;
+        gap: 20px;
+        padding: 1.5rem 1rem;
+        margin-bottom: 1.5rem;
+    }
+}

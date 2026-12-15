@@ -1,0 +1,62 @@
+@use "../utilities/variables" as *;
+
+header {
+    background-color: $secundario;
+    width: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.logo {
+    width: 13rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.50rem;
+    padding-left: 2rem;
+    margin-left: -2rem;
+}
+
+/* color del texto */
+.estiloslinknav {
+    color: $terciario;
+    font-family: $fuente-secundaria;
+    font-size: 1.25rem;
+}
+
+// menu de navegacion
+nav li a:hover {
+    color: $terciario;
+    text-decoration: solid;
+
+    // anidamos las pseudoclases
+    &:active {
+        text-decoration: solid;
+    }
+
+    &:focus {
+        text-decoration: solid;
+    }
+
+    &:visited {
+        color: $primario;
+        text-decoration: solid;
+    }
+}
+
+/* boton nav/bar search */
+.botonheader {
+    background-color: $primario;
+    color: $terciario;
+    font-family: $fuente-secundaria;
+    border-radius: 15px;
+}
+
+.botonheader:hover {
+    background-color: $terciario;
+}

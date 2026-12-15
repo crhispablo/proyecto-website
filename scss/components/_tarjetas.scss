@@ -1,0 +1,32 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+@use "../utilities/extends" as *;
+
+// tarjetas de home
+.card-personalizada {
+    background-color: $primario;
+    color: $cuarto;
+}
+
+// tarjetas productos
+/* SECCION PRODUCTOS */
+
+/* Ajusta la altura de las imágenes dentro del carrusel */
+.carousel-inner img {
+    height: 520px;
+    /* Cambiá a la altura que prefieras (ej. 350px, 450px) */
+    object-fit: cover;
+    /* Evita que la foto se estire o deforme, recortando prolijo */
+    @extend %anchototal;
+    /*le damos un borde a la imagen*/
+    border-radius: 50px;
+}
+
+.banner {
+    max-width: 420px;
+    /* Ancho máximo que va a tener el carrusel */
+    margin: 2rem auto;
+    /* Centra horizontalmente y da espacio arriba/abajo */
+}
+
+//
