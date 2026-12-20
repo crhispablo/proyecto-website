@@ -1,3 +1,16 @@
 %anchototal {
     max-width: 100%;
 }
+
+// animacion
+@keyframes aparicionsuave {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

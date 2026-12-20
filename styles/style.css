@@ -7,6 +7,16 @@
   max-width: 100%;
 }
 
+@keyframes aparicionsuave {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 body {
   margin: 0;
   padding: 0;
@@ -150,6 +160,9 @@ footer .redes img {
   border-radius: 50px;
   object-fit: cover;
 }
+.contenedorgaleria {
+  animation: aparicionsuave 2.5s ease;
+}
 
 .imagenuno {
   grid-area: imagenA;
@@ -224,6 +237,7 @@ ul {
   color: #FFFFFF;
   font-family: "Open Sans", sans-serif;
   font-size: 1.25rem;
+  transition: all 0.5s;
 }
 
 nav li a:hover {
@@ -272,6 +286,7 @@ p {
 .tituloprincipal {
   color: #0700AD;
   font-weight: 900;
+  --animate-duration: 8s;
 }
 
 /* SECCION NOSOTROS */
