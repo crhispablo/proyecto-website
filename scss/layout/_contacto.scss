@@ -81,7 +81,7 @@
 .botonform {
     background-color: $secundario;
     color: $terciario;
-    font-family: "$fuentesecundaria", sans-serif;
+    font-family: $fuente-secundaria, sans-serif;
     border-radius: 15px;
 
 
@@ -91,7 +91,7 @@
 }
 
 form {
-    font-family: "$fuentesecundaria", sans-serif;
+    font-family: $fuente-secundaria, sans-serif;
     color: $secundario;
     border-radius: 15px;
 }

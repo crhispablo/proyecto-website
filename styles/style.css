@@ -411,7 +411,7 @@ p {
 .botonform {
   background-color: #1A1A1A;
   color: #FFFFFF;
-  font-family: "$fuentesecundaria", sans-serif;
+  font-family: "Open Sans", sans-serif, sans-serif;
   border-radius: 15px;
 }
 .botonform:hover {
@@ -419,7 +419,7 @@ p {
 }
 
 form {
-  font-family: "$fuentesecundaria", sans-serif;
+  font-family: "Open Sans", sans-serif, sans-serif;
   color: #1A1A1A;
   border-radius: 15px;
 }
