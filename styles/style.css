@@ -378,7 +378,7 @@ p {
 /* Centra y asegura el texto de los h2 */
 .contenedorcontacto article h2 {
   text-align: center;
-  font-family: "$fuentesecundaria", sans-serif;
+  font-family: "Open Sans", sans-serif, sans-serif;
   font-size: 1.5rem;
   /* Ajustá el tamaño del título */
   margin: 0.5rem 0;
