@@ -286,7 +286,7 @@ p {
 .tituloprincipal {
   color: #0700AD;
   font-weight: 900;
-  --animate-duration: 8s;
+  --animate-duration: 2s;
 }
 
 /* SECCION NOSOTROS */
