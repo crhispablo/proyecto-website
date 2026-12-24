@@ -14,11 +14,13 @@
 
     @include grid(1fr, repeat(4, 1fr), "imagenA" "imagenB" "imagenC" "imagenD", 30px);
 
-    padding: 4rem;
+    padding: 1.5rem;
+
+
 
     figure img {
         @extend %anchototal;
-        height: 480px;
+        height: 280px;
         border-radius: 50px;
         object-fit: cover;
     }
@@ -46,10 +48,26 @@
 
 .stock {
     // llamamos al mixin flex
-    @include flex(null, null, end, null);
+    @include flex(row, flex-end, center, null);
     margin-top: 2rem;
     font-size: 2rem;
     font-weight: bold;
+}
+
+
+// Vista Tablet
+@include tablet {
+
+    /* galeria */
+    .contenedorgaleria {
+        @include grid(repeat(2, 1fr), auto, "imagenA imagenB" "imagenC imagenD", 20px);
+        padding: 2.5rem;
+
+        figure img {
+            height: 320px;
+            border-radius: 35px;
+        }
+    }
 }
 
 // vista de escritorio
@@ -59,18 +77,14 @@
     /* galeria */
     .contenedorgaleria {
 
-        @include grid(repeat(2, 1fr), repeat(2, 1fr), "imagenA imagenB" "imagenC imagenD", 30px);
+        @include grid(repeat(2, 1fr), repeat(2, 1fr), "imagenA imagenB" "imagenC imagenD", 20px);
 
         padding: 4rem;
-    }
-}
 
-// Vista Tablet
-@include tablet {
 
-    /* galeria */
-    .contenedorgaleria {
-        @include grid(repeat(2, 1fr), auto, "imagenA imagenB" "imagenC imagenD", 15px);
-        padding: 2rem;
+        figure img {
+            height: 420px; // Permite ver las 4 fotos en pantalla sin scrollear de más
+            border-radius: 50px;
+        }
     }
 }

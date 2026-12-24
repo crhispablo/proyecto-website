@@ -159,10 +159,10 @@ footer .redes img {
   grid-template-rows: repeat(4, 1fr);
   grid-template-areas: "imagenA" "imagenB" "imagenC" "imagenD";
   grid-gap: 30px;
-  padding: 4rem;
+  padding: 1.5rem;
 }
 .contenedorgaleria figure img {
-  height: 480px;
+  height: 280px;
   border-radius: 50px;
   object-fit: cover;
 }
@@ -188,23 +188,14 @@ footer .redes img {
 
 .stock {
   display: flex;
-  align-items: end;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
   margin-top: 2rem;
   font-size: 2rem;
   font-weight: bold;
 }
 
-@media (min-width: 1024px) {
-  /* galeria */
-  .contenedorgaleria {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(2, 1fr);
-    grid-template-areas: "imagenA imagenB" "imagenC imagenD";
-    grid-gap: 30px;
-    padding: 4rem;
-  }
-}
 @media (min-width: 768px) {
   /* galeria */
   .contenedorgaleria {
@@ -212,8 +203,27 @@ footer .redes img {
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: auto;
     grid-template-areas: "imagenA imagenB" "imagenC imagenD";
-    grid-gap: 15px;
-    padding: 2rem;
+    grid-gap: 20px;
+    padding: 2.5rem;
+  }
+  .contenedorgaleria figure img {
+    height: 320px;
+    border-radius: 35px;
+  }
+}
+@media (min-width: 1024px) {
+  /* galeria */
+  .contenedorgaleria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: "imagenA imagenB" "imagenC imagenD";
+    grid-gap: 20px;
+    padding: 4rem;
+  }
+  .contenedorgaleria figure img {
+    height: 420px;
+    border-radius: 50px;
   }
 }
 header {
@@ -400,7 +410,7 @@ p {
 .contenedorcontacto article h2 {
   text-align: center;
   font-family: "Open Sans", sans-serif, sans-serif;
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   /* Ajustá el tamaño del título */
   margin: 0.5rem 0;
 }
