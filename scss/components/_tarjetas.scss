@@ -11,20 +11,23 @@
 // tarjetas productos
 /* SECCION PRODUCTOS */
 
-/* Ajusta la altura de las imágenes dentro del carrusel */
-.carousel-inner img {
-    height: 520px;
-    /* Cambiá a la altura que prefieras (ej. 350px, 450px) */
-    object-fit: cover;
-    /* Evita que la foto se estire o deforme, recortando prolijo */
-    @extend %anchototal;
-    /*le damos un borde a la imagen*/
-    border-radius: 50px;
+.banner {
+    width: 100%;
+    max-width: 1000px;
+    /* Ancho cómodo de banner en PC */
+    margin: 2rem auto;
 }
 
-.banner {
-    max-width: 420px;
-    /* Ancho máximo que va a tener el carrusel */
-    margin: 2rem auto;
-    /* Centra horizontalmente y da espacio arriba/abajo */
+.carousel-inner img {
+    height: 280px;
+    /* Móvil */
+    object-fit: cover;
+    @extend %anchototal;
+    border-radius: 20px;
+
+    @media (min-width: 768px) {
+        height: 450px;
+        /* PC / Tablet */
+        border-radius: 40px;
+    }
 }
