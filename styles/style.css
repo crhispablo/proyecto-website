@@ -102,6 +102,8 @@ footer .redes {
   align-items: center;
   gap: 1rem;
   list-style: none;
+  padding: 0;
+  margin: 0;
 }
 footer .redes img {
   width: 3rem;

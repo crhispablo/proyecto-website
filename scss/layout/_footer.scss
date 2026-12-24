@@ -17,6 +17,8 @@ footer {
         // llamamos al mixin flex
         @include flex(null, null, center, 1rem);
         list-style: none; // Quita los puntos de la lista
+        padding: 0; // <-- CLAVE: elimina el padding-left que desvía el centro
+        margin: 0; // <-- Evita márgenes por defecto del <ul>
 
         img {
             width: 3rem; // Ajustá este valor según el tamaño deseado
